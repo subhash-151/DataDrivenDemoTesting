@@ -2,7 +2,6 @@ package com.travel.testcase;
 
 import java.io.File;
 import java.io.IOException;
-
 import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
@@ -49,7 +48,7 @@ public class BaseClass {
 	{
 		TakesScreenshot takesScreenshot= (TakesScreenshot)driver; 
 		File scr = takesScreenshot.getScreenshotAs(OutputType.FILE); 
-		File des= new File("C:\\Users\\Subhash Kumar\\TechXeeria\\travel\\Screenshots\\sby.png" ); 
+		File des= new File("C:\\Users\\Subhash Kumar\\TechXeeria\\DataDrivenDemoProject\\Screenshots\\sby.png" ); 
 		FileUtils.copyFile(scr, des); 
 	}
 	@DataProvider(name="datapro")

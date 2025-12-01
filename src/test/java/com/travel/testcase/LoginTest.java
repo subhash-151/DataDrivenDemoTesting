@@ -4,7 +4,6 @@ import java.io.IOException;
 
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
-
 import com.travel.pageobject.LoginPage;
 import com.travel.pageobject.LogoutPage;
 import com.travel.utilities.DataDrivenTesting;

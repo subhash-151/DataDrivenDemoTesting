@@ -7,7 +7,7 @@ import java.util.Properties;
 
 public class ReadConfiguration {
 
-	String path="C:\\Users\\Subhash Kumar\\TechXeeria\\travel\\confriguration\\config.properties";
+	String path="C:\\Users\\Subhash Kumar\\TechXeeria\\DataDrivenDemoProject\\confriguration\\config.properties";
 	Properties pro;
 
 	public ReadConfiguration()

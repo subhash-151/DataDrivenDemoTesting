@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-30T11:47:13 IST" name="Default suite" finished-at="2025-11-30T11:47:22 IST" duration-ms="8806">
+  <suite started-at="2025-12-01T15:08:34 IST" name="Default suite" finished-at="2025-12-01T15:08:43 IST" duration-ms="9297">
     <groups>
     </groups>
-    <test started-at="2025-11-30T11:47:13 IST" name="Default test" finished-at="2025-11-30T11:47:22 IST" duration-ms="8806">
+    <test started-at="2025-12-01T15:08:34 IST" name="Default test" finished-at="2025-12-01T15:08:43 IST" duration-ms="9297">
       <class name="com.travel.testcase.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.travel.testcase.LoginTest@5c90e579]" started-at="2025-11-30T11:47:13 IST" name="setUp" finished-at="2025-11-30T11:47:15 IST" duration-ms="1804" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.travel.testcase.LoginTest@5c90e579]" started-at="2025-12-01T15:08:34 IST" name="setUp" finished-at="2025-12-01T15:08:37 IST" duration-ms="3398" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.travel.testcase.LoginTest@5c90e579]" started-at="2025-11-30T11:47:17 IST" name="login" data-provider="datapro" finished-at="2025-11-30T11:47:21 IST" duration-ms="4196" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.travel.testcase.LoginTest@5c90e579]" started-at="2025-12-01T15:08:39 IST" name="login" data-provider="datapro" finished-at="2025-12-01T15:08:43 IST" duration-ms="3673" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -27,7 +27,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.travel.testcase.LoginTest@5c90e579]" started-at="2025-11-30T11:47:21 IST" name="login" data-provider="datapro" finished-at="2025-11-30T11:47:22 IST" duration-ms="615" status="FAIL">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.travel.testcase.LoginTest@5c90e579]" started-at="2025-12-01T15:08:43 IST" name="login" data-provider="datapro" finished-at="2025-12-01T15:08:43 IST" duration-ms="416" status="FAIL">
           <params>
             <param index="0">
               <value is-null="true"/>
@@ -48,7 +48,7 @@ at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
 at jdk.proxy2/jdk.proxy2.$Proxy12.sendKeys(Unknown Source)
 at com.travel.pageobject.LoginPage.getuserName(LoginPage.java:25)
-at com.travel.testcase.LoginTest.login(LoginTest.java:19)
+at com.travel.testcase.LoginTest.login(LoginTest.java:18)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
